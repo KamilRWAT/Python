@@ -1,0 +1,11 @@
+[Python] Zajęcia 1 - typy danych
+https://gemini.google.com/share/e40f95d2f04d
+
+[Python] Zajęcia 2 - if/match
+https://gemini.google.com/share/489f78dc91c0
+
+[Python] Zajęcia 3 - Pętle
+https://gemini.google.com/share/d98e37a8cdb0
+
+[Python] Zajęcia 4 - kontenery danych
+https://gemini.google.com/share/801c721fb548
